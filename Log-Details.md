@@ -6,6 +6,7 @@ Below is a list of the various log categories you will encounter in the log file
  - [Other Data](#other-data)
  - [Not Present in AA241x Version](#not-present-in-aa241x-version)
 
+
  An example log file can be found [here](https://github.com/msberk/Firmware/wiki/files/MBerk_Bix3_040516.px4log)
  
 ##### Mapping of Variables #####
