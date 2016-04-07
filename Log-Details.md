@@ -6,6 +6,8 @@ Below is a list of the various log categories you will encounter in the log file
  - [Other Data](#other-data)
  - [Not Present in AA241x Version](#not-present-in-aa241x-version)
 
+ An example log file can be found [here](https://github.com/msberk/Firmware/wiki/files/MBerk_Bix3_040516.px4log)
+ 
 ##### Mapping of Variables #####
 Here is a brief mapping between the variables you have access to in your code and variables in the logs
 (note these mappings only matter in the "aa241x" branch of the code when you begin programming your own firmware)::
