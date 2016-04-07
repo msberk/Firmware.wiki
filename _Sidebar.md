@@ -1,9 +1,11 @@
 - [Home](https://github.com/msberk/Firmware/wiki/Home)
+
 <!---
 ### QGroundControl ###
 
 1. [Documentation](https://github.com/msberk/Firmware/wiki/QGroundControl-Guide)
 --->
+
 ### Data Logs ###
 
 1. [Downloading Data Logs](https://github.com/msberk/Firmware/wiki/Data-Logs)
