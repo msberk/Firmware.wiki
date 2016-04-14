@@ -1,34 +1,10 @@
 # Data Structures #
 Below is a list of the data structures that you will encounter in the code and an explanation of the fields within each of the structures.
 
- - [Picture Result](#picture-result)
  - [High Data](#high-data)
  - [Low Data](#low-data)
- - [Mission Parameters](#mission-parameters)
  - [AAH Parameters](#aah-parameters)
  - [AAL Parameters](#aal-parameters)
-
-
-## Picture Result ##
-This struct contains the information returned by the virtual camera onboard.
-	
-	src/modules/uORB/topics/aa241x_picture_result.h
-
-	struct picture_result_s {
-		bool pic_taken;			/**< if true, a picture was successfully taken */
-		uint64_t time_us;		/**< unix timestamp in microseconds at which the picture was taken */
-		float center_n;			/**< North coordinate (North distance from center in [m]) of the center of the picture */
-		float center_e;			/**< East coordinate (East distance from center in [m]) of the center of the picture */
-		float center_d;			/**< Down coordinate (negative vertical distance from bottom) of the center of the picture */
-		float pic_d;			/**< diameter in [m] of the picture taken */
-		int num_cells;			/**< number of grid cells in view (length of vectors i, j, and state) */
-
-		int i[9];		/**< array containing the i coordinate of grid cells in view */
-		int j[9];		/**< array containing the j coordinate of the grid cells in view */
-		int state[9];	/**< the state of the grid cell in view */
-	};
-
-Note: while the i, j, and state arrays are 9 element long, only the first *num_cells* elements will contain valid data.
 
 
 ## High Data ##
@@ -110,41 +86,6 @@ The low data struct servers much the same purpose as the high data struct, just 
 	};
 
 This struct has all the same features as the high data struct.
-
-## Mission Parameters ##
-Struct of all the mission definition parameters.
-
-	src/modules/aa241x_high/aa241x_high_aux.h
-	src/modules/aa241x_low/aa241x_low_aux.h
-
-	struct mis_params {
-		float min_alt;			/**< minimum allowed flight altitude during mission [m] */
-		float max_alt;			/**< maximum allowed flight altitude during mission [m] */
-		float auto_alt;			/**< altitude by which auto must be enabled for a mission start [m] */
-		float cell_width;		/**< height and width of each grid cell [m] */
-		float duration;			/**< duration of time the fire will keep propagating [min] */
-		float max_radius;		/**< the maximum allowed radial distance from the center of lake lag [m] */
-		float timestep;			/**< timestep of fire propagation [sec] */
-		float std;				/**< std used for fire propgation direction */
-		float t_pic;			/**< minimum time between successive pictures [sec] */
-		float min_fov;			/**< minimum field of view of the camera [m] */
-		float max_fov;			/**< maximum field of view of the camera [m] */
-		int index;				/**< the mission index you are currently running */
-		float water_weight;		/**< the amount of water weight you are currently carrying [g] */
-		float weight_per_drop;	/**< the amount of weight needed for each drop of water [g/drop] */
-		float ctr_lat;			/**< gps lat of the center of lake lag */
-		float ctr_lon;			/**< gps lon of the center of lake lag */
-		float ctr_alt;			/**< gps altitude of the bottom of lake lag */
-	};
-
-	struct mis_params mission_parameters;			/**< local copies of mission parameters */
-
-If you want to access any of the parameters within your code, you can simple access that parameter in the following manner with the following include:
-
-	#include "aa241x_high_aux.h" 	// for files in the aa241x_high/ folder
-	#include "aa241x_low_aux.h"		// for files in the aa241x_low/ folder
-	
-	float min_alt = mission_parameters.min_alt;
 
 
 ## AAH Parameters ##
