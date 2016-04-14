@@ -4,19 +4,11 @@ Parameters are values that can be set from QGroundControl and can be used in you
 Safety note:  it is not recommended to change any gain style parameters while flying in AUTO mode, it is best to do so in MANUAL mode, switch to AUTO and be prepared to switch back to MANUAL if the values are way off.
 
 ## Overview ##
-There are 3 sets of parameters that you will be interested in:
+There are 2 sets of parameters that you will be interested in:
 
- - AA
  - AAH
  - AAL
 
-### AA ###
-There are only 2 AA parameters
-
- - `AA_WATER_WGHT` (float)
-	 - This is the amount of weight in grams that your UAV can carry.  Please make sure to correctly fill in this value from QGroundControl.
- - `AA_MIS_INDEX` (int)
-	 - This is the index of the mission you are currently running.  Index should be run sequentially starting from 0.  Please make sure you have correctly set this value from QGroundControl before flying a mission.
 
 ### AAH ###
 These are your custom parameters that you have created for use in the high priority module.
