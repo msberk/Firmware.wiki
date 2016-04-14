@@ -45,4 +45,5 @@ Here are just a variety of other resources that may or may not be useful.  I do 
 All of the competition missions can be found here: [competition missions](https://github.com/msberk/Firmware/wiki/Missions)
 --->
 
-Credit: This wiki was shamelessly copied from Adrien Perkins ([adrnp](https://github.com/adrnp)) and almost all of the AA241x PX4 code development can be attributed to him. Thanks Adrien!!!
+## Credit ##
+This wiki was shamelessly copied from Adrien Perkins ([adrnp](https://github.com/adrnp)) and almost all of the AA241x PX4 code development can be attributed to him. Thanks Adrien!!!
