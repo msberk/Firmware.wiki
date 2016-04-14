@@ -26,10 +26,6 @@ The following variables that you can access are defined in the NED Frame:
     float position_D_baro 		// note: this is down, so altitude above ground is a negative value
     
 
-**IJ - i, j**
-
-These are the grid coordinates within the grid that represents the lake for fire purposes. i is the row, and j is the column.  The grid is aligned with the cardinal directions, meaning that the row number (i) increases as you travel South and the column number (j) increases as you travel East.
-
 **Body Frame - x,y,z and u,v,w**
 
 These are the body frame coordinates.  This applies to the body acceleration and body velocity variables.  This is a frame attached to the vehicle body, meaning it rolls, yaws and pitches with the vehicle.
