@@ -91,7 +91,7 @@ The following files are for your control law code and can be edited:
 	 - Contains definition of parameters and functions required to initialize and update parameters.
  - `aa241x_high_params.h`
 	 - Contains the defintion of structs required to hold the parameter information.
- - `module.mk`
+ - `CMakeLists.txt`
 	 - makefile for the module, must contain all the source files to be compiled for the module.
 
 ### Low Priority Module ###
