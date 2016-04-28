@@ -95,4 +95,4 @@ offload the burden of programming the transmitter.
 
 ### Low Priority Module ###
 
-The low priority modules has the exact same structure as the high priority module.  The main difference is that is runs with a lower priority than the high priority module.
+The low priority modules has the exact same structure as the high priority module save for the manual mixer.  The main difference is that is runs with a lower priority than the high priority module and that you cannot write to the actuators from the low priority module (two modules cannot both write to the servo outputs or else a data race can occur)
