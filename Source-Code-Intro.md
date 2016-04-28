@@ -88,7 +88,7 @@ The following files are for your control law code and can be edited:
  - `aa241x_high_params.h`
 	 - Contains the definition of structs required to hold the parameter information.
  - `aa241x_high_manual_mixer.cpp`
-         - Contains the manual passthrough mixer, can be used for elevon (flying wing) models, flaperon models, etc to
+	 - Contains the manual passthrough mixer, can be used for elevon (flying wing) models, flaperon models, etc to
 offload the burden of programming the transmitter.
  - `CMakeLists.txt`
 	 - makefile for the module, must contain all the source files to be compiled for the module.
