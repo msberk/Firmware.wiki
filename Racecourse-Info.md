@@ -27,7 +27,8 @@ gate_width = 50;
 
 pylon(1).x  = round(start.x  + leg*cos(tiltrad));
 pylon(1).y  = round(start.y  + leg*sin(tiltrad));
-pylon(1).angle = atan2(pylon(1).y - start.y, pylon(1).x - start.x) + pi/2; % angle is the angle in radians from
+% angle is the angle in radians from which the turn will start if flying CW around pylon
+pylon(1).angle = atan2(pylon(1).y - start.y, pylon(1).x - start.x) + pi/2; 
 
 pylon(2).x  = round(pylon(1).x + leg*cos(tiltrad-2*pi/3));
 pylon(2).y  = round(pylon(1).y + leg*sin(tiltrad-2*pi/3));
