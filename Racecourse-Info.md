@@ -6,6 +6,7 @@ The overall course tilt is -25degrees (angle of first leg relative to East)
 - Lake Lag Coordinates: 150N, -96E  
 - Lat, Lon: 37.423793377431593, -122.1771788187338
 - Gate width: 50m (25m on either side of pylon), +35degrees relative to East  
+  
 Notes on the gate: you must pass from the appropriate side of the gate (opposite of triangle for start, same side as triangle for finish) to the other within the gate's boundaries (set by the angle and width of the gate)
 
 ### Pylon 1
