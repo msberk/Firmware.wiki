@@ -48,4 +48,4 @@ sf_gate(4).x = start.x + gate_width/2 * cos(tiltrad + pi/3) - 10*cos(tiltrad - p
 sf_gate(4).y = start.y + gate_width/2 * sin(tiltrad + pi/3) - 10*sin(tiltrad - pi/6);
 ```
 
-Note that `start.x`, `start.y`, `tilt`, `gate_width`, and `leg` will be settable parameters in the unlikely case that we will need to adjust the course due to a flying site change or something similar. I will add them to the aux file so that you won't have to recreate the code block above in your navigation algorithm and they can be read in simply.
+Note that `start.x`, `start.y`, `tilt`, `gate_width`, and `leg` will be settable parameters in the unlikely case that we will need to adjust the course due to a flying site change or something similar. I will add them (as well as the pylon locations in Lake Lag coordinates and their start angles) to the aux file so that you won't have to recreate the code block above in your navigation algorithm and they can be read in simply.
