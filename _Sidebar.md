@@ -25,6 +25,10 @@
 3. [Creating parameters](https://github.com/msberk/Firmware/wiki/Parameters)
 4. [Data structures you will encounter](https://github.com/msberk/Firmware/wiki/Data-Structures)
 
+### Mission Info/Setup ###
+
+1. [Racecourse Info](https://github.com/msberk/Firmware/wiki/Racecourse-Info)
+
 ### Other Resources ###
 
 1. [Main PX4 Website](https://pixhawk.org/choice)
