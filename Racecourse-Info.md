@@ -21,7 +21,8 @@ Notes on the gate: you must pass from the appropriate side of the gate (opposite
 
 Where the generating function is:
 ```
-tiltrad = -0.436332 % radian equivalent to -25deg from E
+tilt = -25; % deg
+tiltrad = tilt*deg2rad % -0.436332, radian equivalent to -25deg from E
 leg = 243.84 % meter equivalent to 800ft
 
 start.x = -96; start.y = 150;
