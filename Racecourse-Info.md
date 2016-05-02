@@ -23,6 +23,7 @@ tiltrad = -0.436332 % radian equivalent to -25deg from E
 leg = 243.84 % meter equivalent to 800ft
 
 start.x = -96; start.y = 150;
+gate_width = 50;
 
 pylon(1).x  = round(start.x  + leg*cos(tiltrad));
 pylon(1).y  = round(start.y  + leg*sin(tiltrad));
