@@ -114,7 +114,7 @@ This contains all of the attitude information.
  - *PitchRate* [rad/sec] - pitch rate
  - *Roll* [rad] - roll ranges from -pi..pi
  - *RollRate* [rad/sec] - roll rate
- - *Yaw* [rad] - yaw ranges from -pi..pi
+ - *Yaw* [rad] - yaw ranges from -pi..pi (note that in NED coordinate system this means that 0 is pointed N, pi/2 is E, -pi/2 is W, +/- pi is S)
  - *YawRate* [rad/sec] - yaw rate
  - *qw*, *qx*, *qy*, *qz* - quaternions
 
