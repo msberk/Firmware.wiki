@@ -28,6 +28,7 @@
 ### Mission Info/Setup ###
 
 1. [Racecourse Info](https://github.com/msberk/Firmware/wiki/Racecourse-Info)
+2. [Mission Parameters](https://github.com/msberk/Firmware/wiki/Mission-Parameters)
 
 ### Other Resources ###
 
