@@ -31,6 +31,18 @@ Here is a brief mapping between the variables you have access to in your code an
  - `position_D_baro` -> *Dbaro*
  - `ground_speed` -> *GrndSpd* or *GrndCrs* (depending on code version)
 
+[**AMIS**](#amis---aa241x-mission-data)
+ - `in_mission` -> *InM*
+ - `start_time` -> *STim*
+ - `current_time` -> *CTim*
+ - `final_time` -> *FTim*
+ - `mission_failed` -> *MFail*
+ - `turn_num` -> *TrnNum*  
+ - `turn_degrees` -> *TurnDeg*
+ - `num_violations` -> *NumV* 
+ - `in_violation` -> *InV* 
+ - `out_of_bounds` -> *OoB*
+
 [**IMU**](#imu---inertial-measurement-unit)
  - `accel_body_x` -> *AccX*
  - `accel_body_y` -> *AccY*
@@ -90,6 +102,18 @@ Only present in the AA241x version of the code.  This contains the calculated au
  - *u* [m/s] - body velocity in the x direction
  - *v* [m/s] - body velocity in the y direction
  - *w* [m/s] - body velocity in the z direction
+
+##### AMIS - AA241x Mission Data
+ - *InM* [bool] - Whether or not you are actively in the mission (after start, before finish)
+ - *STim* [usec] - Start time in microseconds using the absolute time function of the Pixhawk
+ - *CTim* [sec] - Current mission time in seconds from crossing the start line
+ - *FTim* [sec] - Final total time after crossing the finish line
+ - *MFail* [bool] - Whether or not you have failed the mission
+ - *TrnNum* [int] - Which turn number you are on (-1: not in mission, 0: no turns completed, 1: first turn completed, 2: all turns completed)
+ - *TurnDeg* [deg] - Total accumulated degrees of the current turn
+ - *NumV* [int] - Total number of keepout violations
+ - *InV* [bool] - Whether or not you are currently violating the keepout condition
+ - *OoB* [bool] - Whether or not you are currently out of bounds
 
 ##### AIRS - Airspeed
 Only meaningful if pitot tube is installed.
