@@ -36,6 +36,7 @@ The source code can be a little intimidating the first time you take a look at i
 These will detail the code implementation of the mission so that it is easy for you to integrate your control/navigation code in a flexible way, as well as so you can understand the algorithmic details of how the flight will be judged.
 
 1. [Racecourse Info](https://github.com/msberk/Firmware/wiki/Racecourse-Info)
+2. [Mission Parameters](https://github.com/msberk/Firmware/wiki/Mission-Parameters)
 
 ## Other Resources ##
 Here are just a variety of other resources that may or may not be useful.  I do highly recommend the PX4 Framework Overview for those of you who are interested in learning more about the structure and design of the PX4 software.
