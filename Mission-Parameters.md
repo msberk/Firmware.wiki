@@ -1,8 +1,8 @@
 There are several new parameters which you now have access to for mission setup. Most you will not need to modify, but some you will need to change depending on the specifics of your mission.
 
 ##### Parameters you will need to choose:
-- *AA_ALT_MIN* [m] - Minimum allowable altitude for your flight window. Depending on what is required, may be 40 or 70
-- *AA_ALT_MAX* [m] - Maximum allowable altitude for your flight window. Depending on what is required, may be 60 or 90
+- *AA_ALT_MIN* [m] - Minimum allowable altitude for your flight window. Depending on what is required, may be 40 or 70. This is compared against your GPS altitude, not barometric.
+- *AA_ALT_MAX* [m] - Maximum allowable altitude for your flight window. Depending on what is required, may be 60 or 90. This is compared against your GPS altitude, not barometric.
 - *AA_TEAM* [int] - Set to your team number
 
 ##### Parameters which you should not change
@@ -19,5 +19,4 @@ There are several new parameters which you now have access to for mission setup.
 - *AAMIS_FSTART* [bool] [0] - Forces one to always be "In Mission," used for debugging the mission
 - *AAMIS_DEBUG* [bool] [0] - Activates a bunch of telemetry downlink used for debugging the mission
 - *AAMIS_MIS_FAIL* [bool] [1] - Activates whether or not a mission failure ends the current mission
-
 
